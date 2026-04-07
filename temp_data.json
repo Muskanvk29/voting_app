@@ -1,0 +1,16 @@
+{
+  "name": " Narendra Modi",
+  "party": "Bharatiya Janata Party" ,
+  "age": 73,
+  "votes":[
+    {
+    "user": "dfssdfgr344gthgnn",
+    "votedAt": "2024-06-01T12:00:00Z"
+  },
+  {
+    "user": "dfssdfgr344gthgnn",
+    "votedAt": "2024-06-01T12:00:00Z"
+  }
+  ],
+  "voteCount": 2
+}
